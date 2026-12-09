@@ -1,0 +1,163 @@
+{
+  "baseline": {
+    "episodes": 6,
+    "completed": 6,
+    "errors": 0,
+    "success_rate": 0.0,
+    "success_rate_all_attempts": 0.0,
+    "mean_return": -36.03851691464245,
+    "mean_final_distance": 1.082963313671757,
+    "mean_policy_queries": 25.0,
+    "mean_planning_seconds": 0.0,
+    "fallback_steps": 0,
+    "paired_n": 6,
+    "paired_return_delta_mean_ci95": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "paired_success_delta_mean_ci95": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "combined": {
+    "episodes": 6,
+    "completed": 6,
+    "errors": 0,
+    "success_rate": 0.8333333333333334,
+    "success_rate_all_attempts": 0.8333333333333334,
+    "mean_return": -23.43766827755464,
+    "mean_final_distance": 0.24971269451393963,
+    "mean_policy_queries": 4879.666666666667,
+    "mean_planning_seconds": 0.5524465788333638,
+    "fallback_steps": 0,
+    "paired_n": 6,
+    "paired_return_delta_mean_ci95": [
+      12.600848637087806,
+      11.698968063687706,
+      13.559078713410862
+    ],
+    "paired_success_delta_mean_ci95": [
+      0.8333333333333334,
+      0.5,
+      1.0
+    ]
+  },
+  "finite": {
+    "episodes": 6,
+    "completed": 6,
+    "errors": 0,
+    "success_rate": 0.8333333333333334,
+    "success_rate_all_attempts": 0.8333333333333334,
+    "mean_return": -23.49279206070871,
+    "mean_final_distance": 0.2421142425041424,
+    "mean_policy_queries": 1184.0,
+    "mean_planning_seconds": 0.16032388899999242,
+    "fallback_steps": 0,
+    "paired_n": 6,
+    "paired_return_delta_mean_ci95": [
+      12.545724853933734,
+      11.666378255614838,
+      13.476995038923292
+    ],
+    "paired_success_delta_mean_ci95": [
+      0.8333333333333334,
+      0.5,
+      1.0
+    ]
+  },
+  "hybrid": {
+    "episodes": 6,
+    "completed": 6,
+    "errors": 0,
+    "success_rate": 1.0,
+    "success_rate_all_attempts": 1.0,
+    "mean_return": -23.776639935970014,
+    "mean_final_distance": 0.24177822213196362,
+    "mean_policy_queries": 2869.6666666666665,
+    "mean_planning_seconds": 0.3056262571666271,
+    "fallback_steps": 0,
+    "paired_n": 6,
+    "paired_return_delta_mean_ci95": [
+      12.261876978672428,
+      11.152496374690633,
+      13.380973166246276
+    ],
+    "paired_success_delta_mean_ci95": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "lqr": {
+    "episodes": 6,
+    "completed": 6,
+    "errors": 0,
+    "success_rate": 1.0,
+    "success_rate_all_attempts": 1.0,
+    "mean_return": -23.792212750410872,
+    "mean_final_distance": 0.24145641360963777,
+    "mean_policy_queries": 1174.1666666666667,
+    "mean_planning_seconds": 0.15104426450001066,
+    "fallback_steps": 0,
+    "paired_n": 6,
+    "paired_return_delta_mean_ci95": [
+      12.246304164231569,
+      11.133897414821307,
+      13.366692553716987
+    ],
+    "paired_success_delta_mean_ci95": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "pss": {
+    "episodes": 6,
+    "completed": 6,
+    "errors": 0,
+    "success_rate": 0.0,
+    "success_rate_all_attempts": 0.0,
+    "mean_return": -35.79786207659124,
+    "mean_final_distance": 1.0638294603697507,
+    "mean_policy_queries": 2214.0,
+    "mean_planning_seconds": 0.23810305266661658,
+    "fallback_steps": 0,
+    "paired_n": 6,
+    "paired_return_delta_mean_ci95": [
+      0.24065483805120755,
+      0.17050090976307666,
+      0.3145333473611552
+    ],
+    "paired_success_delta_mean_ci95": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "random": {
+    "episodes": 6,
+    "completed": 6,
+    "errors": 0,
+    "success_rate": 0.0,
+    "success_rate_all_attempts": 0.0,
+    "mean_return": -28.17216443205413,
+    "mean_final_distance": 0.48212192746112664,
+    "mean_policy_queries": 1962.1666666666667,
+    "mean_planning_seconds": 0.15369893716665692,
+    "fallback_steps": 0,
+    "paired_n": 6,
+    "paired_return_delta_mean_ci95": [
+      7.866352482588314,
+      7.229102996615215,
+      8.530222066294924
+    ],
+    "paired_success_delta_mean_ci95": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "backend": {
+    "name": "toy",
+    "noise": 0.01
+  },
+  "tasks": [
+    "green",
+    "blue"
+  ],
+  "seeds": [
+    7,
+    19,
+    31
+  ],
+  "initial_ids": [
+    0
+  ],
+  "methods": [
+    "baseline",
+    "random",
+    "pss",
+    "lqr",
+    "hybrid",
+    "finite",
+    "combined"
+  ],
+  "steps": 25,
+  "planner": {
+    "probes": 12,
+    "subspace_rank": 3,
+    "probe_epsilon": 0.12,
+    "probe_observations": 3,
+    "train_branches": 10,
+    "validation_branches": 3,
+    "identification_steps": 6,
+    "horizon": 5,
+    "option_rank": 2,
+    "amplitudes": [
+      0.5,
+      1
+    ],
+    "radius": 1.5,
+    "q_weights": [
+      5,
+      5,
+      0.5,
+      0.5
+    ],
+    "refit_interval": 4,
+    "random_candidates": 6,
+    "query_budget": 1000
+  }
+}

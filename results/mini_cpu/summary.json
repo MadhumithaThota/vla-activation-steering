@@ -1,0 +1,117 @@
+{
+  "baseline": {
+    "episodes": 1,
+    "completed": 1,
+    "errors": 0,
+    "success_rate": 0.0,
+    "success_rate_all_attempts": 0.0,
+    "mean_return": -18.928292382296334,
+    "mean_final_distance": 0.6147190254784766,
+    "mean_policy_queries": 15.0,
+    "mean_planning_seconds": 0.0,
+    "fallback_steps": 0,
+    "paired_n": 1,
+    "paired_return_delta_mean_ci95": [
+      0.0,
+      null,
+      null
+    ],
+    "paired_success_delta_mean_ci95": [
+      0.0,
+      null,
+      null
+    ]
+  },
+  "combined": {
+    "episodes": 1,
+    "completed": 1,
+    "errors": 0,
+    "success_rate": 1.0,
+    "success_rate_all_attempts": 1.0,
+    "mean_return": -14.797353434905235,
+    "mean_final_distance": 0.4342212404331127,
+    "mean_policy_queries": 1476.0,
+    "mean_planning_seconds": 0.32984692899987067,
+    "fallback_steps": 0,
+    "paired_n": 1,
+    "paired_return_delta_mean_ci95": [
+      4.130938947391099,
+      null,
+      null
+    ],
+    "paired_success_delta_mean_ci95": [
+      1.0,
+      null,
+      null
+    ]
+  },
+  "hybrid": {
+    "episodes": 1,
+    "completed": 1,
+    "errors": 0,
+    "success_rate": 1.0,
+    "success_rate_all_attempts": 1.0,
+    "mean_return": -14.822131950617273,
+    "mean_final_distance": 0.4227496311191878,
+    "mean_policy_queries": 984.0,
+    "mean_planning_seconds": 0.2232731459999968,
+    "fallback_steps": 0,
+    "paired_n": 1,
+    "paired_return_delta_mean_ci95": [
+      4.106160431679061,
+      null,
+      null
+    ],
+    "paired_success_delta_mean_ci95": [
+      1.0,
+      null,
+      null
+    ]
+  },
+  "lqr": {
+    "episodes": 1,
+    "completed": 1,
+    "errors": 0,
+    "success_rate": 1.0,
+    "success_rate_all_attempts": 1.0,
+    "mean_return": -14.834162621614421,
+    "mean_final_distance": 0.4273247116542205,
+    "mean_policy_queries": 647.0,
+    "mean_planning_seconds": 0.13572027300006084,
+    "fallback_steps": 0,
+    "paired_n": 1,
+    "paired_return_delta_mean_ci95": [
+      4.094129760681913,
+      null,
+      null
+    ],
+    "paired_success_delta_mean_ci95": [
+      1.0,
+      null,
+      null
+    ]
+  },
+  "pss": {
+    "episodes": 1,
+    "completed": 1,
+    "errors": 0,
+    "success_rate": 0.0,
+    "success_rate_all_attempts": 0.0,
+    "mean_return": -18.83454048253378,
+    "mean_final_distance": 0.6004348224408765,
+    "mean_policy_queries": 890.0,
+    "mean_planning_seconds": 0.1940836250000757,
+    "fallback_steps": 0,
+    "paired_n": 1,
+    "paired_return_delta_mean_ci95": [
+      0.09375189976255527,
+      null,
+      null
+    ],
+    "paired_success_delta_mean_ci95": [
+      0.0,
+      null,
+      null
+    ]
+  }
+}

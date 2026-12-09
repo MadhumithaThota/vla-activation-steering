@@ -1,0 +1,8 @@
+{
+  "backend": {"name": "robomimic", "checkpoint": "checkpoints/lift_bc.pth", "trust_checkpoint": true,
+    "device": "cpu", "layer": "auto", "site": "output", "state_keys": ["robot0_eef_pos", "robot0_gripper_qpos"], "target": null},
+  "tasks": ["lift"], "seeds": [7], "initial_ids": [1], "methods": ["baseline"], "steps": 200,
+  "planner": {"probes": 12, "subspace_rank": 3, "probe_epsilon": 0.5, "probe_observations": 1,
+    "train_branches": 10, "validation_branches": 3, "identification_steps": 5, "horizon": 5,
+    "option_rank": 2, "amplitudes": [1], "radius": 2, "refit_interval": 3, "query_budget": 300}
+}

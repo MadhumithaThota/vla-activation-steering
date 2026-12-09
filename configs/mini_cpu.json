@@ -1,0 +1,9 @@
+{
+  "backend": {"name": "mini", "checkpoint": "checkpoints/mini.pt", "noise": 0.02},
+  "tasks": ["green"], "seeds": [7], "initial_ids": [0],
+  "methods": ["baseline", "pss", "lqr", "hybrid", "combined"], "steps": 15,
+  "planner": {"probes": 12, "subspace_rank": 2, "probe_epsilon": 0.2, "probe_observations": 2,
+    "train_branches": 8, "validation_branches": 3, "identification_steps": 6,
+    "horizon": 4, "option_rank": 2, "amplitudes": [1], "radius": 1.5,
+    "q_weights": [5,5,0.5,0.5], "refit_interval": 3, "query_budget": 350}
+}

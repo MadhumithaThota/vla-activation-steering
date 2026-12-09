@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "vla-steering-research"
+version = "0.2.0"
+description = "Independent activation steering and controllability research framework"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+[project.optional-dependencies]
+research = ["matplotlib>=3.7", "pytest>=7", "pillow>=9"]
+torch = ["torch>=2.2"]
+[project.scripts]
+vla-steer = "steering.cli:main"
+[tool.setuptools.packages.find]
+include = ["steering*", "examples*"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]

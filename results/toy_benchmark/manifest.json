@@ -1,0 +1,93 @@
+{
+  "config": {
+    "backend": {
+      "name": "toy",
+      "noise": 0.01
+    },
+    "planner": {
+      "probes": 12,
+      "subspace_rank": 3,
+      "probe_epsilon": 0.12,
+      "probe_observations": 3,
+      "train_branches": 10,
+      "validation_branches": 3,
+      "identification_steps": 6,
+      "radius": 1.5,
+      "ridge": 1e-05,
+      "horizon": 5,
+      "option_rank": 2,
+      "amplitudes": [
+        0.5,
+        1
+      ],
+      "discount": 0.98,
+      "intervention_penalty": 0.0,
+      "q": 1.0,
+      "r": 0.15,
+      "method": "combined",
+      "basis": "pss",
+      "difference": "central",
+      "epsilon_multipliers": [
+        1.0,
+        2.0,
+        4.0
+      ],
+      "audit_count": 0,
+      "audit_keep": 8,
+      "q_weights": [
+        5,
+        5,
+        0.5,
+        0.5
+      ],
+      "action_scale": [],
+      "terminal_weight": 3.0,
+      "shaping_weight": 0.0,
+      "finite_hybrid": true,
+      "random_candidates": 6,
+      "height_axis": null,
+      "height_kp": 1.0,
+      "height_ki": 0.1,
+      "height_kd": 0.1,
+      "height_dt": 1.0,
+      "height_integral_limit": 2.0,
+      "query_budget": 1000,
+      "refit_interval": 4,
+      "max_model_drift": 0.0,
+      "strict": false,
+      "max_validation_rmse": 0.0
+    },
+    "tasks": [
+      "green",
+      "blue"
+    ],
+    "seeds": [
+      7,
+      19,
+      31
+    ],
+    "initial_ids": [
+      0
+    ],
+    "methods": [
+      "baseline",
+      "random",
+      "pss",
+      "lqr",
+      "hybrid",
+      "finite",
+      "combined"
+    ],
+    "steps": 25,
+    "video": false,
+    "save_arrays": false
+  },
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "packages": {
+    "numpy": "2.3.5",
+    "torch": "2.10.0+cpu",
+    "matplotlib": "3.10.8"
+  },
+  "checkpoint_sha256": null
+}

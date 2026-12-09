@@ -1,0 +1,18 @@
+{
+  "backend": {
+    "name": "libero", "checkpoint": "openvla/openvla-7b-finetuned-libero-spatial",
+    "suite": "libero_spatial", "unnorm_key": "libero_spatial", "device": "cuda:0",
+    "dtype": "bfloat16", "quantization": 0, "trust_remote_code": true,
+    "layer": "auto", "site": "input", "tokens": "last", "center_crop": true,
+    "state_keys": ["robot0_eef_pos", "robot0_gripper_qpos"], "target": null,
+    "warmup": 10
+  },
+  "tasks": [0], "seeds": [7], "initial_ids": [1], "methods": ["baseline"], "steps": 220,
+  "planner": {
+    "probes": 6, "subspace_rank": 2, "probe_epsilon": 8, "epsilon_multipliers": [1,2,4],
+    "probe_observations": 1, "train_branches": 6, "validation_branches": 2,
+    "identification_steps": 4, "horizon": 3, "option_rank": 2, "amplitudes": [1],
+    "radius": 16, "refit_interval": 5, "query_budget": 180, "shaping_weight": 0.0,
+    "finite_hybrid": false, "strict": false
+  }
+}

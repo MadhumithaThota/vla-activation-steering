@@ -1,0 +1,25 @@
+# Python 3.10, install torch 2.2.0 + torchvision 0.17.0 separately first.
+# Compatibility profile based on official OpenVLA/LIBERO requirements; not runtime verified here.
+numpy==1.26.4
+transformers==4.40.1
+tokenizers==0.19.1
+timm==0.9.10
+accelerate==0.29.3
+huggingface-hub==0.23.4
+sentencepiece>=0.1.99
+protobuf<5
+robosuite==1.4.1
+mujoco==2.3.7
+bddl==1.0.1
+gym==0.25.2
+easydict==1.9
+cloudpickle==2.2.1
+opencv-python==4.9.0.80
+imageio[ffmpeg]>=2.31
+h5py>=3.8
+scipy>=1.10
+numba<0.62
+future>=0.18
+matplotlib>=3.7,<3.10
+pillow>=9,<12
+pytest>=7
